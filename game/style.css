@@ -1,0 +1,23 @@
+/* Glass Eel Hours — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1d26; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #f3e9d2;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #12303c;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback { display: none; }
